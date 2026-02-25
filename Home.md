@@ -18,10 +18,10 @@ File Import — Drag in existing audio files for transcription
 Simple to use. Nothing to sign up for. Just press record and let BrieflyMind do the rest.
 
 
-<img width="1260" height="2736" alt="Simulator Screenshot - iPhone Air - 2026-02-25 at 18 08 18" src="https://github.com/user-attachments/assets/587eaaae-7aee-44bf-a615-8caf2dcc0102" />
-<img width="1260" height="2736" alt="Simulator Screenshot - iPhone Air - 2026-02-25 at 18 08 40" src="https://github.com/user-attachments/assets/a0921da2-4a4b-4ed2-90a0-0cd7d1e3c022" />
-<img width="1260" height="2736" alt="Simulator Screenshot - iPhone Air - 2026-02-25 at 18 08 35" src="https://github.com/user-attachments/assets/f54a60b1-36f3-4f34-807d-eda444a01333" />
-<img width="1260" height="2736" alt="Simulator Screenshot - iPhone Air - 2026-02-25 at 18 08 29" src="https://github.com/user-attachments/assets/a3f0ba34-ca72-4054-b1e3-32cd5dda10a3" />
+<img width="260" height="550" alt="Simulator Screenshot - iPhone Air - 2026-02-25 at 18 08 18" src="https://github.com/user-attachments/assets/587eaaae-7aee-44bf-a615-8caf2dcc0102" />
+<img width="260" height="550" alt="Simulator Screenshot - iPhone Air - 2026-02-25 at 18 08 40" src="https://github.com/user-attachments/assets/a0921da2-4a4b-4ed2-90a0-0cd7d1e3c022" />
+<img width="260" height="550" alt="Simulator Screenshot - iPhone Air - 2026-02-25 at 18 08 35" src="https://github.com/user-attachments/assets/f54a60b1-36f3-4f34-807d-eda444a01333" />
+<img width="260" height="550" alt="Simulator Screenshot - iPhone Air - 2026-02-25 at 18 08 29" src="https://github.com/user-attachments/assets/a3f0ba34-ca72-4054-b1e3-32cd5dda10a3" />
 
 Contact Information:
 Email: awatch@gmail.com
