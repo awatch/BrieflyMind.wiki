@@ -25,30 +25,30 @@ Simple to use. Nothing to sign up for. Just press record and let BrieflyMind do 
 BrieflyMind App is built to help you summarize meetings and capture action items. This policy describes how we handle your voice and text data when you use AI-powered services.
 
 1. Data We Collect
-Audio Recordings: We collect the audio you record through the App for the sole purpose of transcription and summarization.
+> Audio Recordings: We collect the audio you record through the App for the sole purpose of transcription and summarization.
 
-Transcripts & Summaries: We store the text generated from your audio so you can access it later.
+> Transcripts & Summaries: We store the text generated from your audio so you can access it later.
 
-Device Identifiers: We may collect basic device info (model, OS version) to ensure the App runs correctly.
+> Device Identifiers: We may collect basic device info (model, OS version) to ensure the App runs correctly.
 
 2. Third-Party AI Processing 
-To provide summarization and action-item extraction, BrieflyMind shares your data with third-party Artificial Intelligence providers. By using these features, you acknowledge that:
+> To provide summarization and action-item extraction, BrieflyMind shares your data with third-party Artificial Intelligence providers. By using these features, you acknowledge that:
 
-Providers: Your audio or transcribed text is sent to OpenAI (ChatGPT API) and/or Google (Gemini API).
-Purpose: Data is sent only to generate transcripts, summaries, and action items as requested by you.
+> Providers: Your audio or transcribed text is sent to OpenAI (ChatGPT API) and/or Google (Gemini API).
+> Purpose: Data is sent only to generate transcripts, summaries, and action items as requested by you.
 
-No Training: We utilize "Enterprise-grade" or "API-tier" connections which, by default, prohibit these providers from using your data to train their global AI models.
+> No Training: We utilize "Enterprise-grade" or "API-tier" connections which, by default, prohibit these providers from using your data to train their global AI models.
 
 3. How Data is Stored
-Local Storage: Your recordings and summaries are stored on your device using encrypted local databases.
+> Local Storage: Your recordings and summaries are stored on your device using encrypted local databases.
 
-Cloud Processing: Audio files are temporarily uploaded to our secure processing pipeline and then forwarded to the AI providers mentioned above. We do not retain these audio files on our servers once the transcription is complete unless you have enabled cloud-sync features.
+> Cloud Processing: Audio files are temporarily uploaded to our secure processing pipeline and then forwarded to the AI providers mentioned above. We do not retain these audio files on our servers once the transcription is complete unless you have enabled cloud-sync features.
 
 4. Your Control and Choices
-Explicit Consent: BrieflyMind will ask for your permission before sending your first recording to an external AI service. 
+> Explicit Consent: BrieflyMind will ask for your permission before sending your first recording to an external AI service. 
 
-Deletion: You can delete any recording or summary within the App. Once deleted, it is removed from our temporary cache and your local device.
+> Deletion: You can delete any recording or summary within the App. Once deleted, it is removed from our temporary cache and your local device.
 
 5. Contact Us
-For questions regarding your data or to exercise your privacy rights, please contact us at:
-Email: awatch@gmail.com
+> For questions regarding your data or to exercise your privacy rights, please contact us at:
+> Email: awatch@gmail.com
